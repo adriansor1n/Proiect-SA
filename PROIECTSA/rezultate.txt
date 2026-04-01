@@ -1,0 +1,256 @@
+Observatie importanta:
+Nu au fost testate liste de ordinul zecilor sau sutelor de milioane de elemente.
+Motivul este limitarea hardware (memorie RAM si timp de executie).
+Algoritmii de complexitate O(n^2) (Bubble, Insertion, Selection)
+devin impracticabili chiar si pentru n = 100.000.
+De aceea, testele au fost realizate pana la valori de ordinul miilor sau zeciilor de mii.
+
+Tip date: random
+
+ n = 10
+Bubble    : 0.000004 sec
+Insertion : 0.000002 sec
+Selection : 0.000003 sec
+Merge     : 0.000007 sec
+Quick     : 0.000005 sec
+Counting  : 0.000003 sec
+
+ n = 50
+Bubble    : 0.000065 sec
+Insertion : 0.000037 sec
+Selection : 0.000036 sec
+Merge     : 0.000044 sec
+Quick     : 0.000026 sec
+Counting  : 0.000009 sec
+
+ n = 100
+Bubble    : 0.000248 sec
+Insertion : 0.000127 sec
+Selection : 0.000131 sec
+Merge     : 0.000092 sec
+Quick     : 0.000065 sec
+Counting  : 0.000019 sec
+
+ n = 1000
+Bubble    : 0.033663 sec
+Insertion : 0.015703 sec
+Selection : 0.015107 sec
+Merge     : 0.001363 sec
+Quick     : 0.000978 sec
+Counting  : 0.000192 sec
+
+ n = 5000
+Bubble    : 0.916861 sec
+Insertion : 0.420730 sec
+Selection : 0.374468 sec
+Merge     : 0.007827 sec
+Quick     : 0.005941 sec
+Counting  : 0.000997 sec
+
+ n = 10000
+Bubble    : 4.045758 sec
+Insertion : 2.016359 sec
+Selection : 1.734762 sec
+Merge     : 0.017462 sec
+Quick     : 0.014077 sec
+Counting  : 0.002041 sec
+
+Tip date: sorted
+
+ n = 10
+Bubble    : 0.000003 sec
+Insertion : 0.000001 sec
+Selection : 0.000003 sec
+Merge     : 0.000006 sec
+Quick     : 0.000004 sec
+Counting  : 0.000003 sec
+
+ n = 50
+Bubble    : 0.000039 sec
+Insertion : 0.000003 sec
+Selection : 0.000036 sec
+Merge     : 0.000034 sec
+Quick     : 0.000026 sec
+Counting  : 0.000009 sec
+
+ n = 100
+Bubble    : 0.000149 sec
+Insertion : 0.000007 sec
+Selection : 0.000132 sec
+Merge     : 0.000073 sec
+Quick     : 0.000060 sec
+Counting  : 0.000019 sec
+
+ n = 1000
+Bubble    : 0.018967 sec
+Insertion : 0.000079 sec
+Selection : 0.015872 sec
+Merge     : 0.000904 sec
+Quick     : 0.000726 sec
+Counting  : 0.000205 sec
+
+ n = 5000
+Bubble    : 0.541522 sec
+Insertion : 0.000427 sec
+Selection : 0.391725 sec
+Merge     : 0.005332 sec
+Quick     : 0.004554 sec
+Counting  : 0.001007 sec
+
+ n = 10000
+Bubble    : 2.914230 sec
+Insertion : 0.001732 sec
+Selection : 2.115618 sec
+Merge     : 0.010650 sec
+Quick     : 0.011954 sec
+Counting  : 0.001886 sec
+
+Tip date: reverse
+
+ n = 10
+Bubble    : 0.000004 sec
+Insertion : 0.000003 sec
+Selection : 0.000003 sec
+Merge     : 0.000014 sec
+Quick     : 0.000004 sec
+Counting  : 0.000003 sec
+
+ n = 50
+Bubble    : 0.000073 sec
+Insertion : 0.000060 sec
+Selection : 0.000035 sec
+Merge     : 0.000034 sec
+Quick     : 0.000025 sec
+Counting  : 0.000009 sec
+
+ n = 100
+Bubble    : 0.000290 sec
+Insertion : 0.000231 sec
+Selection : 0.000128 sec
+Merge     : 0.000074 sec
+Quick     : 0.000057 sec
+Counting  : 0.000017 sec
+
+ n = 1000
+Bubble    : 0.044076 sec
+Insertion : 0.031889 sec
+Selection : 0.027038 sec
+Merge     : 0.001564 sec
+Quick     : 0.000903 sec
+Counting  : 0.000204 sec
+
+ n = 5000
+Bubble    : 1.451354 sec
+Insertion : 0.807431 sec
+Selection : 0.395112 sec
+Merge     : 0.005255 sec
+Quick     : 0.004243 sec
+Counting  : 0.000953 sec
+
+ n = 10000
+Bubble    : 7.169227 sec
+Insertion : 3.299896 sec
+Selection : 1.579605 sec
+Merge     : 0.011617 sec
+Quick     : 0.009354 sec
+Counting  : 0.001973 sec
+
+Tip date: nearly
+
+ n = 10
+Bubble    : 0.000003 sec
+Insertion : 0.000002 sec
+Selection : 0.000003 sec
+Merge     : 0.000007 sec
+Quick     : 0.000004 sec
+Counting  : 0.000003 sec
+
+ n = 50
+Bubble    : 0.000042 sec
+Insertion : 0.000006 sec
+Selection : 0.000035 sec
+Merge     : 0.000043 sec
+Quick     : 0.000033 sec
+Counting  : 0.000010 sec
+
+ n = 100
+Bubble    : 0.000174 sec
+Insertion : 0.000029 sec
+Selection : 0.000124 sec
+Merge     : 0.000096 sec
+Quick     : 0.000069 sec
+Counting  : 0.000018 sec
+
+ n = 1000
+Bubble    : 0.020419 sec
+Insertion : 0.002104 sec
+Selection : 0.015196 sec
+Merge     : 0.001164 sec
+Quick     : 0.000806 sec
+Counting  : 0.000196 sec
+
+ n = 5000
+Bubble    : 0.561042 sec
+Insertion : 0.052336 sec
+Selection : 0.363176 sec
+Merge     : 0.006730 sec
+Quick     : 0.004479 sec
+Counting  : 0.000944 sec
+
+ n = 10000
+Bubble    : 2.238817 sec
+Insertion : 0.197295 sec
+Selection : 1.458505 sec
+Merge     : 0.014822 sec
+Quick     : 0.009424 sec
+Counting  : 0.001911 sec
+
+Tip date: flat
+
+ n = 10
+Bubble    : 0.000004 sec
+Insertion : 0.000002 sec
+Selection : 0.000003 sec
+Merge     : 0.000007 sec
+Quick     : 0.000003 sec
+Counting  : 0.000002 sec
+
+ n = 50
+Bubble    : 0.000062 sec
+Insertion : 0.000029 sec
+Selection : 0.000038 sec
+Merge     : 0.000042 sec
+Quick     : 0.000012 sec
+Counting  : 0.000004 sec
+
+ n = 100
+Bubble    : 0.000232 sec
+Insertion : 0.000101 sec
+Selection : 0.000137 sec
+Merge     : 0.000090 sec
+Quick     : 0.000025 sec
+Counting  : 0.000008 sec
+
+ n = 1000
+Bubble    : 0.028900 sec
+Insertion : 0.012510 sec
+Selection : 0.016023 sec
+Merge     : 0.001175 sec
+Quick     : 0.000183 sec
+Counting  : 0.000059 sec
+
+ n = 5000
+Bubble    : 0.794830 sec
+Insertion : 0.335381 sec
+Selection : 0.420503 sec
+Merge     : 0.007261 sec
+Quick     : 0.000799 sec
+Counting  : 0.000306 sec
+
+ n = 10000
+Bubble    : 3.266223 sec
+Insertion : 1.289916 sec
+Selection : 1.599611 sec
+Merge     : 0.014907 sec
+Quick     : 0.001632 sec
+Counting  : 0.000635 sec
